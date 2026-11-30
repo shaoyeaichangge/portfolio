@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" fill="none">
+  <title>AI 工作区文件整理规则示意</title>
+  <desc>新生成的文件按临时、留档、成果和代码分类，同时保护任务开始前已存在的工作区文件。</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#c6d3e1"/></pattern>
+    <filter id="shadow" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#41566d" flood-opacity=".11"/></filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="m2 1 6 4-6 4" stroke="#71849a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect width="720" height="480" fill="#edf2f8"/>
+  <rect x="22" y="22" width="676" height="436" rx="22" fill="#f5f8fb" stroke="#d4deea" stroke-width="2"/>
+  <rect x="23" y="23" width="674" height="434" rx="21" fill="url(#grid)"/>
+  <g font-family="Geist, PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="48" y="46" width="8" height="23" rx="4" fill="#426c9a"/>
+    <text x="70" y="65" fill="#28394c" font-size="21" font-weight="600">给新文件一条清楚的去向</text>
+    <text x="670" y="63" text-anchor="end" fill="#75879a" font-size="13" letter-spacing="1.4">WORKSPACE / FILE RULES</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="48" y="104" width="190" height="236" rx="18" fill="#fbfdff" stroke="#cbd7e5" stroke-width="2"/>
+    <rect x="276" y="104" width="396" height="236" rx="18" fill="#f8fafc" stroke="#cbd7e5" stroke-width="2"/>
+  </g>
+  <g font-family="Geist, PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="72" y="137" fill="#75879a" font-size="12" letter-spacing="1.2">任务开始前</text>
+    <text x="72" y="164" fill="#344a61" font-size="16" font-weight="600">已有文件</text>
+    <rect x="72" y="184" width="142" height="38" rx="10" fill="#edf2f8" stroke="#d4deea"/>
+    <rect x="84" y="196" width="13" height="12" rx="2" fill="#9eb1c5"/>
+    <path d="M84 200h13" stroke="#f8fafc" stroke-width="1.5"/>
+    <text x="107" y="208" fill="#64788e" font-size="12">原有资料</text>
+    <rect x="72" y="231" width="142" height="38" rx="10" fill="#edf2f8" stroke="#d4deea"/>
+    <rect x="84" y="243" width="13" height="12" rx="2" fill="#9eb1c5"/>
+    <path d="M84 247h13" stroke="#f8fafc" stroke-width="1.5"/>
+    <text x="107" y="255" fill="#64788e" font-size="12">现有项目</text>
+    <path d="M85 294v12c0 8 7 13 16 13s16-5 16-13v-12" stroke="#5279a3" stroke-width="2" stroke-linecap="round"/>
+    <path d="M79 294h44v8c0 8-9 14-22 14s-22-6-22-14v-8Z" fill="#e3edf6" stroke="#5279a3" stroke-width="2"/>
+    <text x="133" y="309" fill="#496681" font-size="12" font-weight="600">保持原样</text>
+    <text x="300" y="137" fill="#75879a" font-size="12" letter-spacing="1.2">本次新产物 · 分类归档</text>
+  </g>
+  <path d="M238 222h28" stroke="#71849a" stroke-width="2" marker-end="url(#arrow)"/>
+  <g font-family="Geist, PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="300" y="161" width="166" height="61" rx="13" fill="#eef3f8" stroke="#ccd8e5"/>
+    <rect x="316" y="177" width="22" height="25" rx="4" fill="#fff" stroke="#8299b1" stroke-width="1.5"/>
+    <path d="M321 184h12M321 189h12M321 194h8" stroke="#9badbf" stroke-width="1.3" stroke-linecap="round"/>
+    <text x="350" y="186" fill="#344a61" font-size="13" font-weight="600">临时文件</text>
+    <text x="350" y="204" fill="#75879a" font-size="11">草稿 · 缓存 → 清理</text>
+    <rect x="480" y="161" width="166" height="61" rx="13" fill="#eef3f8" stroke="#ccd8e5"/>
+    <path d="M497 182h23v19h-23zM497 182l11 9 12-9" stroke="#8299b1" stroke-width="1.5" stroke-linejoin="round"/>
+    <text x="529" y="186" fill="#344a61" font-size="13" font-weight="600">留档</text>
+    <text x="529" y="204" fill="#75879a" font-size="11">待定稿 → 保留</text>
+    <rect x="300" y="239" width="166" height="61" rx="13" fill="#e7eef6" stroke="#bfd0e1"/>
+    <path d="M316 258h22v23h-22zM321 264h12M321 269h12M321 274h8" stroke="#5279a3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="350" y="264" fill="#344a61" font-size="13" font-weight="600">成果文件</text>
+    <text x="350" y="282" fill="#75879a" font-size="11">正式交付 → 按版留存</text>
+    <rect x="480" y="239" width="166" height="61" rx="13" fill="#e7eef6" stroke="#bfd0e1"/>
+    <path d="m499 257 9-4 9 4v12c0 6-5 10-9 12-5-2-9-6-9-12v-12Z" stroke="#5279a3" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="m504 266 3 3 6-7" stroke="#5279a3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="529" y="264" fill="#344a61" font-size="13" font-weight="600">代码文件</text>
+    <text x="529" y="282" fill="#75879a" font-size="11">脚本 → 用完清理</text>
+  </g>
+  <path d="M348 328v18h250v-18" stroke="#9aafc5" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <rect x="276" y="366" width="396" height="53" rx="14" fill="#293b50"/>
+  <path d="M299 390h15M306.5 382.5v15" stroke="#dce8f4" stroke-width="1.7" stroke-linecap="round"/>
+  <g font-family="Geist, PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="327" y="389" fill="#f5f8fb" font-size="13" font-weight="600">命名可追溯</text>
+    <text x="327" y="406" fill="#c2d0de" font-size="11">日期 + 项目 + 版本号</text>
+    <text x="648" y="399" text-anchor="end" fill="#aec0d3" font-size="11">只整理本次新建内容</text>
+  </g>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" fill="none">
+  <title>小豆个人助理协作流程</title>
+  <desc>从理解意图到规划、审批、交付与跟进的五步个人助理工作流。</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#c6d3e1"/></pattern>
+    <linearGradient id="path" x1="78" y1="210" x2="638" y2="210" gradientUnits="userSpaceOnUse"><stop stop-color="#7895b5"/><stop offset=".5" stop-color="#426c9a"/><stop offset="1" stop-color="#8fa7c1"/></linearGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#41566d" flood-opacity=".12"/></filter>
+  </defs>
+  <rect width="720" height="480" fill="#edf2f8"/>
+  <rect x="22" y="22" width="676" height="436" rx="22" fill="#f5f8fb" stroke="#d4deea" stroke-width="2"/>
+  <rect x="23" y="23" width="674" height="434" rx="21" fill="url(#grid)"/>
+  <g font-family="Geist, PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="48" y="46" width="8" height="23" rx="4" fill="#426c9a"/>
+    <text x="70" y="65" fill="#28394c" font-size="21" font-weight="600">从一句需求，到一次交付</text>
+    <text x="670" y="63" text-anchor="end" fill="#75879a" font-size="13" letter-spacing="1.5">XIAODOU / WORKFLOW</text>
+  </g>
+  <path d="M87 214H635" stroke="#d1dbe6" stroke-width="8" stroke-linecap="round"/>
+  <path d="M87 214H635" stroke="url(#path)" stroke-width="3" stroke-linecap="round"/>
+  <g filter="url(#shadow)">
+    <circle cx="92" cy="214" r="30" fill="#f9fbfd" stroke="#9fb4ca" stroke-width="2"/>
+    <circle cx="224" cy="214" r="30" fill="#f9fbfd" stroke="#89a4c1" stroke-width="2"/>
+    <circle cx="356" cy="214" r="36" fill="#e5edf6" stroke="#5279a3" stroke-width="2.5"/>
+    <circle cx="488" cy="214" r="30" fill="#f9fbfd" stroke="#89a4c1" stroke-width="2"/>
+    <circle cx="620" cy="214" r="30" fill="#f9fbfd" stroke="#9fb4ca" stroke-width="2"/>
+  </g>
+  <g stroke="#496b8e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M81 207h22M81 214h15M81 221h19"/>
+    <path d="M216 202h16v20h-16zM219 198h10M219 207h10M219 212h7"/>
+    <path d="M348 207l6 6 12-13M348 220h17" stroke-width="2.6"/>
+    <path d="M480 203h16v19h-16zM484 199h8M484 208h8M484 213h5"/>
+    <path d="M612 214a8 8 0 1 1 2.3 5.7M612 206v8h8"/>
+  </g>
+  <g font-family="Geist, PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle">
+    <text x="92" y="273" fill="#344a61" font-size="15" font-weight="600">理解意图</text>
+    <text x="92" y="294" fill="#75879a" font-size="12">目标 · 限制 · 交付</text>
+    <text x="224" y="273" fill="#344a61" font-size="15" font-weight="600">规划执行</text>
+    <text x="224" y="294" fill="#75879a" font-size="12">先查上下文</text>
+    <text x="356" y="273" fill="#344a61" font-size="15" font-weight="600">审批分级</text>
+    <text x="356" y="294" fill="#75879a" font-size="12">对外操作前确认</text>
+    <text x="488" y="273" fill="#344a61" font-size="15" font-weight="600">交付结果</text>
+    <text x="488" y="294" fill="#75879a" font-size="12">明确进度与来源</text>
+    <text x="620" y="273" fill="#344a61" font-size="15" font-weight="600">跟进收尾</text>
+    <text x="620" y="294" fill="#75879a" font-size="12">一次任务一次闭环</text>
+  </g>
+  <path d="M356 254v61" stroke="#9aafc5" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <rect x="226" y="330" width="260" height="76" rx="18" fill="#e6edf5" stroke="#c2d1e0" stroke-width="1.5"/>
+  <circle cx="256" cy="368" r="14" fill="#f8fafc" stroke="#9aafc5"/>
+  <path d="M250 368h12M256 362v12" stroke="#5279a3" stroke-width="1.7" stroke-linecap="round"/>
+  <g font-family="Geist, PingFang SC, Microsoft YaHei, sans-serif">
+    <text x="281" y="362" fill="#344a61" font-size="14" font-weight="600">由风险决定确认时机</text>
+    <text x="281" y="384" fill="#75879a" font-size="12">整理草稿可直接做 · 外部动作先确认</text>
+  </g>
+  <path d="M206 430h308" stroke="#d2dce7" stroke-width="1"/>
+  <text x="360" y="445" text-anchor="middle" fill="#8191a3" font-family="Geist, PingFang SC, Microsoft YaHei, sans-serif" font-size="11" letter-spacing="1.2">可复用的个人事务协作方法</text>
+</svg>
